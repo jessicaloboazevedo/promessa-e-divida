@@ -8,7 +8,7 @@ Fiz para o projeto final do bootcamp de assistentes de IA da DIO com o Santander
 
 ## De onde veio a ideia
 
-Trabalho com prevenção à lavagem de dinheiro. Explicando do jeito mais simples possível, é perguntar de onde o dinheiro veio. Imagina uma pessoa que ganha um salário mínimo e de repente recebe o valor de um apartamento. Pode ser herança, e aí ela mostra o papel e acabou o assunto, mas alguém tem que perguntar.
+A ideia vem da prevenção à lavagem de dinheiro. Explicando do jeito mais simples possível, é perguntar de onde o dinheiro veio. Imagina uma pessoa que ganha um salário mínimo e de repente recebe o valor de um apartamento. Pode ser herança, e aí ela mostra o papel e acabou o assunto, mas alguém tem que perguntar.
 
 Aqui a pergunta é a mesma, só que com hora no lugar de dinheiro. Você diz que tem 12 horas livres por semana. Tá, e de onde elas vieram? O que você fazia nelas na semana passada?
 
