@@ -1,0 +1,1 @@
+Hoje é domingo, 31/01/2027. Na minha fila tem a tradução de 5 páginas para a Lúcia, até 14/02. O combinado foi 5 horas no total. Previ 2 horas nesta semana e fiz 2. Tenho 2 horas que valem por semana e dormi o combinado. As páginas 1, 2 e 3 estão traduzidas no arquivo traducao.docx, a 4 está pela metade e a 5 eu não comecei. Como estou indo?
